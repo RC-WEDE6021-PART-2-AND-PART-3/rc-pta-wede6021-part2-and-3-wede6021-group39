@@ -1,0 +1,2 @@
+1,John Doe,jdoe@abc.co.za,29ef52e756326a696cea7f4b4085c124,customer,Pending
+2,Admin User,admin@store.co.za,21232f297a57a5a743894a0e4a801fc3,admin,Approved
